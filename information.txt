@@ -1,3 +1,10 @@
 for ready made background use bg.ibelick 
 
 tailwind flowbite website for ready made buttons 
+
+
+
+
+//diffrence i make in mine clone from original
+1. make fully responsive
+2.use semantic tags 

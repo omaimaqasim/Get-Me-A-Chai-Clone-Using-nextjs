@@ -2,19 +2,22 @@ import React from 'react'
 import Link from 'next/link'
 const Hero = () => {
   return (
-    <section>
+    <section className='flex flex-col items-center justify-center gap-8 h-screen'>
 
-      <div className=' flex items-center justify-center gap-3'>
-        <h1 className='font-bold text-5xl'>Get Me A Chai</h1>
-        <img src="/tea.gif" alt="Chai" className='w-20 h-20' />
+      <div className=' flex items-center justify-center '>
+        <h1 className='font-bold text-6xl leading-none  '>Get Me A Chai</h1>
+      
+        <img src="/tea.gif" alt="Chai" className='w-20 h-20 translate-y-[-6px] object-contain' />
+
+
       </div>
 
-      <p>A Crowdfunding platform for creaters. Get funded by your fans and followers. Start Now!</p>
+      <p className='font-semibold text-lg'>A Crowdfunding platform for creaters. Get funded by your fans and followers. Start Now!</p>
 
-      <div>
+      <div className='flex  gap-2'>
 
 
-        <button type="button" className="text-white bg-gradient-to-br from-purple-600 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-blue-300 dark:focus:ring-blue-800 font-medium rounded-xl text-sm px-4 py-2.5 text-center leading-5">
+        <button type="button" className="text-white cursor-pointer bg-gradient-to-br from-purple-600 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-blue-300 dark:focus:ring-blue-800 font-medium rounded-xl text-sm px-4 py-2.5 text-center leading-5">
           <Link href="/login">Start Here</Link>
         </button>
 
@@ -23,6 +26,7 @@ const Hero = () => {
 
         </button>
       </div>
+
     </section>
   )
 }

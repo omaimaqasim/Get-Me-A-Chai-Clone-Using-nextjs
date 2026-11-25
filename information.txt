@@ -2,7 +2,33 @@ for ready made background use bg.ibelick
 
 tailwind flowbite website for ready made buttons 
 
+arrow function use :
+const Card = () => <div>Hello</div>//use this when there is only one this to return
+An implicit function in this context means a function where JavaScript automatically returns the result for you, so you don't have to write the return keyword.
 
+const Card = () => (
+  <div>
+    <h1>Hello</h1>
+    <p>Welcome</p>
+  </div>
+)
+//use this when there are multiple lines in a function it is readable 
+
+
+// Need logic/statements
+const Card = () => {
+  const name = "Chai"
+  
+  return (
+    <div>
+      <h1>{name}</h1>
+    </div>
+  )
+}//use this when there are many statement and logic 
+
+The core difference is that grid-cols-3 automatically forces columns to stretch and fill 100% of the width, while your arbitrary grid-cols-[repeat(3,auto)] class forces columns to shrink to the size of their content, leaving empty space to be distributed.
+
+Without that 0, the browser defaults to auto, which means: "Never shrink smaller than the biggest thing inside me."in grid
 
 
 //diffrence i make in mine clone from original

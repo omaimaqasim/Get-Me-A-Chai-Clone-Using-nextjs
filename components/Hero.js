@@ -3,6 +3,20 @@ import Link from 'next/link'
 const Hero = () => {
   return (
     <section className='flex flex-col items-center justify-center gap-8 h-screen'>
+          {/* Glow */}
+          <div
+            className="
+              absolute
+              left-100
+              -top-50
+              -z-10
+              -translate-x-1/2
+              h-[700px]
+              w-[700px]
+              rounded-full
+              bg-[radial-gradient(circle_400px_at_50%_50%,#fbfbfb36,transparent)]
+            "
+          />
 
       <div className=' flex items-center justify-center '>
         <h1 className='font-bold text-6xl leading-none  '>Get Me A Chai</h1>

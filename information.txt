@@ -34,3 +34,22 @@ Without that 0, the browser defaults to auto, which means: "Never shrink smaller
 //diffrence i make in mine clone from original
 1. make fully responsive
 2.use semantic tags 
+
+
+dont waste your time on designing ui more use build in code from google like tailwind login to google button
+
+NextAuth gives you ready-made authentication functionality so you don't have to build the whole login/logout and session system yourself.
+
+
+DIFFRECE BW THIS RENDER WAY
+
+WAY : ONE FOR RENDERING COMPONENT BUT IT HAS CHILDREN
+<SessionWrapper>
+  <Navbar />
+  <Dashboard />
+</SessionWrapper>
+
+WAY: TWO FOR RENDERING COMPONENT BUT IT HAS NO  CHILDREN
+
+<SessionWrapper />
+this is self closing tag

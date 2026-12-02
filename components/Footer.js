@@ -3,10 +3,10 @@ import Link from 'next/link'
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
 const Footer = () => {
   return (
-   <footer className='flex items-center justify-between py-1 px-12 min-h-37.5 bg-gray-950'>
-    <div className=' flex flex-col h-full'>
+   <footer className='flex items-center justify-between  px-10 min-h-37.5 bg-gray-950'>
+    <div className=' flex flex-col gap-5'>
 
-      <div className='flex flex-col gap-1'>
+      <div className='flex flex-col gap-2'>
         <p>Copyright &copy; 2023 Get Me A Chai | All rights reserved!</p>
         <p className='text-gray-500 text-sm'>Made by Omaima Qasim with ❤️</p>
       </div>
@@ -25,7 +25,7 @@ const Footer = () => {
 
     <div className='flex flex-col items-center gap-4'>
       <p>Follow me on </p>
-      <div className=' flex gap-2 *:transition-all *:duration-150 *:ease-in-out'>
+      <div className=' flex gap-3 *:transition-all *:duration-150 *:ease-in-out'>
         <button className='border border-zinc-400 hover:bg-gray-800 rounded-full py-2 px-4' >
            <Link href='https://github.com' className='flex gap-2 items-center' target='_blank' rel='noopener noreferrer'>
              <FaGithub />

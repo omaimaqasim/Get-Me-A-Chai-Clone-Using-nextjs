@@ -2,6 +2,7 @@
 import React from 'react'
 import Link from 'next/link'
 import { FiSearch } from "react-icons/fi";
+import { useSession, signIn, signOut } from "next-auth/react"
 const Navbar = () => {
     const { data: session } = useSession()
   if(session) {
@@ -19,7 +20,7 @@ const Navbar = () => {
           <FiSearch size={18} />
         </button>
 
-        <Link href="/login">
+        <Link href="/login" onClick={() => signIn("github")}>
           <button type="button" className="text-white cursor-pointer bg-gradient-to-br from-purple-600 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-blue-300 dark:focus:ring-blue-800 font-medium rounded-xl text-sm px-4 py-2.5 text-center leading-5">Login</button>
         </Link>
       </div>

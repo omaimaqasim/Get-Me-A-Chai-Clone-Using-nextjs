@@ -4,7 +4,6 @@ import "./globals.css";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import SessionWrapper from "@/components/SessionWrapper";
-import { useSession, signIn, signOut } from "next-auth/react"//next auth
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
